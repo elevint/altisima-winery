@@ -21,3 +21,7 @@ Known parity notes:
   template references); they 404 here identically.
 - WordPress AJAX endpoints (admin-ajax.php, wpforms submit) are not
   replicated — form posts and calendar month-paging are visual only.
+- Exception: the Age Gate plugin's birthdate check IS functional. Its
+  client assets are vendored under `public/wp-content/plugins/age-gate/dist`
+  and `api/age-gate-check.js` reimplements `/wp-json/age-gate/v3/check`
+  (rewired in `vercel.json`), so the 21+ entry gate verifies for real.

@@ -1,3 +1,8 @@
 {
-  "trailingSlash": true
+  "trailingSlash": true,
+  "rewrites": [
+    { "source": "/wp-json/age-gate/v3/check", "destination": "/api/age-gate-check" },
+    { "source": "/wp-json/age-gate/v3/check/", "destination": "/api/age-gate-check" },
+    { "source": "/wp-admin/admin-ajax.php", "destination": "/api/age-gate-check" }
+  ]
 }
