@@ -36,8 +36,8 @@
 <link href='https://fonts.gstatic.com' crossorigin='anonymous' rel='preconnect' />
 <link rel="alternate" type="application/rss+xml" title="Altisima Winery &raquo; Feed" href="/feed/" />
 <link rel="alternate" type="application/rss+xml" title="Altisima Winery &raquo; Comments Feed" href="/comments/feed/" />
-<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="/wp-json/oembed/1.0/embed?url=https%3A%2F%2Faltisimawinery.com%2Fgaspars-restaurant%2F" />
-<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="/wp-json/oembed/1.0/embed?url=https%3A%2F%2Faltisimawinery.com%2Fgaspars-restaurant%2F&#038;format=xml" />
+
+
 <style type="text/css" media="all">
 .wpautoterms-footer{background-color:#ffffff;text-align:center;}
 .wpautoterms-footer a{color:#000000;font-family:Arial, sans-serif;font-size:14px;}
@@ -145,7 +145,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <script id="wpautoterms_base-js" src="/wp-content/plugins/auto-terms-of-service-and-privacy-policy/js/base.js?ver=3.0.5"></script>
 <script id="tp-tools-js" src="/wp-content/plugins/revslider/public/assets/js/rbtools.min.js?ver=6.2.23"></script>
 <script id="revmin-js" src="/wp-content/plugins/revslider/public/assets/js/rs6.min.js?ver=6.2.23"></script>
-<link rel="https://api.w.org/" href="/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="/wp-json/wp/v2/pages/11779" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="/xmlrpc.php?rsd" />
+
 <link rel='shortlink' href='/?p=11779' />
 <meta name="generator" content="Elementor 4.2.4; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto">
 
@@ -221,6 +221,37 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 			//});
 		  };</script>
 <style id="wp-custom-css">
+
+/* Fast OpenTable CTA (replaces hanging remote widget loader) */
+.altisima-opentable-cta {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  padding: 8px 16px 24px;
+}
+.altisima-reserve-btn {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 14px 28px !important;
+  background: #1a472a !important;
+  color: #fff !important;
+  border-radius: 4px;
+  text-decoration: none !important;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.altisima-reserve-btn:hover,
+.altisima-reserve-btn:focus {
+  background: #14351f !important;
+  color: #fff !important;
+  transform: translateY(-1px);
+}
+
 /* OpenTable widget centering (desktop + mobile) */
 .opentable-wrapper{
   width: 100%;
@@ -640,9 +671,7 @@ class="post-11779 page type-page status-publish ast-article-single" id="post-117
 			<div class="elementor-widget-wrap elementor-element-populated">
 						<div class="elementor-element elementor-element-47a481e2 elementor-widget__width-initial elementor-widget elementor-widget-html" data-id="47a481e2" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
 				<div class="elementor-widget-container">
-					<div class="opentable-wrapper">
-  <script type="text/javascript" src="//www.opentable.com/widget/reservation/loader?rid=1238563&type=standard&theme=standard&color=1&dark=false&iframe=true&domain=com&lang=en-US&newtab=false&ot_source=Restaurant%20website&cfe=true"></script>
-</div>
+					<div class="opentable-wrapper altisima-opentable-cta"><a class="elementor-button elementor-button-link elementor-size-sm altisima-reserve-btn" href="https://www.opentable.com/restaurant/profile/1238563" target="_blank" rel="noopener noreferrer" aria-label="Reserve a table at Gaspar's Restaurant on OpenTable"><span class="elementor-button-content-wrapper"><span class="elementor-button-text">Reserve a Table on OpenTable</span></span></a></div>
 
 				</div>
 				</div>
@@ -1462,7 +1491,8 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
 </script>
 <div class="wpautoterms-footer"><p>
 		<a href="/wpautoterms/privacy-policy/">Privacy Policy</a><span class="separator"> - </span><a href="/wpautoterms/terms/">Terms and Conditions</a></p>
-</div>	</body>
+</div>	<script id="altisima-static-js" src="/js/altisima-static.js" defer></script>
+</body>
 </html>
 
 <!-- Cached by WP-Optimize (gzip) - https://teamupdraft.com/wp-optimize/ - Last modified: September 3, 2026 9:28 pm (America/Los_Angeles UTC:-7) -->
