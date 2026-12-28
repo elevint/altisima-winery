@@ -3,6 +3,10 @@
   "rewrites": [
     { "source": "/wp-json/age-gate/v3/check", "destination": "/api/age-gate-check" },
     { "source": "/wp-json/age-gate/v3/check/", "destination": "/api/age-gate-check" },
-    { "source": "/wp-admin/admin-ajax.php", "destination": "/api/age-gate-check" }
+    { "source": "/wp-admin/admin-ajax.php", "destination": "/api/age-gate-check" },
+    { "source": "/wp-json", "destination": "/api/static-empty" },
+    { "source": "/wp-json/", "destination": "/api/static-empty" },
+    { "source": "/wp-json/:path*", "destination": "/api/static-empty" },
+    { "source": "/xmlrpc.php", "destination": "/api/static-empty" }
   ]
 }
